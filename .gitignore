@@ -1,0 +1,4 @@
+*.blend1
+*.log
+renders/com_test_*.png
+renders/film_test_*.png
